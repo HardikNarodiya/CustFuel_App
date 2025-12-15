@@ -1,0 +1,21 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/*.log
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+<<<<<<< HEAD
+public/relcon-tech
+public/js/app.js
+.vscode
+package-lock.json
+package-lock.json
+=======
+>>>>>>> 2516d7bfe54457319a70a2d5734cbc90f875f2cd

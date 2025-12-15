@@ -1,0 +1,42 @@
+import { Line, mixins } from 'vue-chartjs';
+const { reactiveProp } = mixins;
+
+export default {
+    extends: Line,
+    mixins: [reactiveProp],
+    props: {
+        chartData: {
+            type: Object,
+            default: null
+        }
+    },
+    data() {
+        return {
+            options: {
+                scales: {
+                    yAxes: [{
+                        display: true,
+                        ticks: {
+                            beginAtZero: true
+                        }
+                    }],
+                    xAxes: [{
+                        display: true
+                    }]
+                },
+                elements: {
+                    line: {
+                        fill: true, // Enable fill for the mountain effect
+                        tension: 0.4 // Add some curve to the line (optional)
+                    }
+                },
+                legend: { position: 'bottom' },
+                responsive: true,
+                maintainAspectRatio: false
+            }
+        };
+    },
+    mounted() {
+        this.renderChart(this.chartData, this.options);
+    }
+};
